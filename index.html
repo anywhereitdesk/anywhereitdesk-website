@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnywhereITDesk | Remote IT Support and Endpoint Security</title>
+  <meta name="description" content="AnywhereITDesk provides remote IT support, endpoint security with CrowdStrike Falcon, and device management for Windows, Mac and mobile.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="brand">AnywhereITDesk</a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#hire">Hire me</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Remote IT support, anywhere</p>
+        <h1>Reliable IT support and endpoint security for your team, wherever they work.</h1>
+        <p class="lead">I help businesses keep their laptops, desktops and accounts secure, managed and running smoothly, with fast remote support and no office visit required.</p>
+        <div class="actions">
+          <a href="#contact" class="btn btn-primary">Get in touch</a>
+          <a href="#services" class="btn btn-ghost">See services</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Services</h2>
+        <p class="section-intro">From day-to-day help desk work to full endpoint security, I cover the tools your team relies on.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Remote IT support</h3>
+            <p>Fast, secure remote help for software issues, setup, troubleshooting and everyday user requests.</p>
+          </article>
+          <article class="card">
+            <h3>Endpoint security</h3>
+            <p>Deployment and management of CrowdStrike Falcon to detect and stop threats on every device.</p>
+          </article>
+          <article class="card">
+            <h3>Device management</h3>
+            <p>Management and policy control with JAMF (Apple), JumpCloud, ManageEngine and Microsoft Intune.</p>
+          </article>
+          <article class="card">
+            <h3>Active Directory</h3>
+            <p>User, group and policy administration, plus clean account setup and access control.</p>
+          </article>
+          <article class="card">
+            <h3>Windows support</h3>
+            <p>Installation, configuration, updates, performance tuning and troubleshooting for Windows devices.</p>
+          </article>
+          <article class="card">
+            <h3>Mac support</h3>
+            <p>Setup, management, security and troubleshooting for macOS devices in business environments.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <h2>Certifications</h2>
+        <p class="section-intro">Verified skills in the security and management platforms I use every day.</p>
+        <ul class="cert-list">
+          <li><span class="check">&#10003;</span> CrowdStrike Falcon certification (5 certifications completed)</li>
+          <li><span class="progress">&#9679;</span> JAMF certification (in progress)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="hire" class="section">
+      <div class="container">
+        <h2>Hire me on Upwork or Fiverr</h2>
+        <p class="section-intro">Prefer to work through a marketplace? Find my profiles and past work there.</p>
+        <div class="actions">
+          <!-- TODO: replace # with the Upwork profile URL -->
+          <a href="#" class="btn btn-primary" id="upwork-link">Upwork profile</a>
+          <!-- TODO: replace # with the Fiverr profile URL -->
+          <a href="#" class="btn btn-ghost" id="fiverr-link">Fiverr profile</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact">
+        <div>
+          <h2>Contact</h2>
+          <p class="section-intro">Tell me a little about your team and what you need. I will reply as soon as I can.</p>
+          <p><strong>Email:</strong> <a href="mailto:hello@anywhereitdesk.com">hello@anywhereitdesk.com</a></p>
+        </div>
+        <form id="contact-form" class="form">
+          <label>Name
+            <input type="text" name="name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" required>
+          </label>
+          <label>Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-note">This form opens your email app with your message ready to send to hello@anywhereitdesk.com.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> AnywhereITDesk. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = e.target;
+      var subject = encodeURIComponent('Website enquiry from ' + f.name.value);
+      var body = encodeURIComponent(
+        'Name: ' + f.name.value + '\n' +
+        'Email: ' + f.email.value + '\n\n' +
+        f.message.value
+      );
+      window.location.href = 'mailto:hello@anywhereitdesk.com?subject=' + subject + '&body=' + body;
+    });
+  </script>
+
+</body>
+</html>
